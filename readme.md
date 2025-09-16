@@ -3,7 +3,6 @@
 Esta guía está pensada para aprender las **utilidades esenciales de TailwindCSS** de manera práctica y rápida.  
 Incluye ejemplos con código que puedes copiar y pegar para experimentar.
 
----
 
 ## 🎨 1. Fondos y Bordes
 
@@ -14,6 +13,8 @@ Incluye ejemplos con código que puedes copiar y pegar para experimentar.
   Mi Botón
 </button>
 ```
+
+Botón azul con texto **blanco**, **negrita**, **padding** y **bordes** redondeados que oscurece al pasar el ratón.
 
 - `bg-blue-500`: Fondo azul (nivel 500).  
 - `hover:bg-blue-700`: Cambia a azul oscuro al pasar el ratón (nivel 700).  
@@ -32,6 +33,8 @@ Incluye ejemplos con código que puedes copiar y pegar para experimentar.
 </div>
 ```
 
+Tarjeta blanca con **padding**, **bordes** redondeados, **sombra**, **título** destacado y **texto** descriptivo en gris.
+
 - `bg-white`: Fondo blanco.
 - `p-6`: Relleno en todos los lados.
 - `rounded-lg`: Bordes grandes redondeados.
@@ -44,6 +47,8 @@ Incluye ejemplos con código que puedes copiar y pegar para experimentar.
   Caja con borde rojo
 </div>
 ```
+
+Caja con borde rojo, padding interno y esquinas redondeadas.
 
 - `border`: Aplica un borde sólido de 1px en todos los lados del elemento.
 - `border-red-500`: Cambia el color del borde a rojo (nivel 500) dentro de la escala de Tailwind.
@@ -59,6 +64,8 @@ Incluye ejemplos con código que puedes copiar y pegar para experimentar.
 <h1 class="text-4xl font-extrabold text-gray-800">Bienvenido a la guía</h1>
 ```
 
+Título grande en gris oscuro con fuente muy gruesa (extra bold).
+
 `text-4xl`: Tamaño de fuente extra grande.
 `font-extrabold`: Peso de la fuente extra-bold.
 `text-gray-800`: Color del texto gris oscuro (nivel 800).
@@ -72,6 +79,8 @@ Incluye ejemplos con código que puedes copiar y pegar para experimentar.
 </p>
 ```
 
+Párrafo de tamaño base, color gris medio y con interlineado relajado para mejor lectura.
+
 `text-base`: Tamaño de fuente por defecto.
 `text-gray-600`: Color del texto gris.
 `leading-relaxed`: Espaciado entre líneas relajado.
@@ -81,6 +90,7 @@ Incluye ejemplos con código que puedes copiar y pegar para experimentar.
 ```html
 <p class="uppercase tracking-widest text-xs text-blue-500">Etiqueta</p>
 ```
+Etiqueta en mayúsculas, muy pequeña, con espaciado amplio entre letras y color azul.
 
 `uppercase`: Transforma el texto a mayúsculas.
 `tracking-widest`: Aumenta el espaciado entre letras.
@@ -95,6 +105,8 @@ Incluye ejemplos con código que puedes copiar y pegar para experimentar.
 </a>
 ```
 
+Enlace azul que se subraya al pasar el ratón.
+
 `text-blue-500`: pinta el texto de azul (nivel 500).
 `hover:underline`: subraya el texto al pasar el ratón.
 
@@ -106,6 +118,7 @@ Incluye ejemplos con código que puedes copiar y pegar para experimentar.
 ```html
 <div class="m-8 p-4 bg-gray-100">Caja con margen y relleno</div>
 ```
+Caja con margen externo amplio, padding interno y fondo gris claro.
 
 `m-8`: agrega un margen externo de 2rem (32px) en todos los lados.  
 `p-4`: agrega un padding interno de 1rem (16px) en todos los lados.  
@@ -117,6 +130,7 @@ Incluye ejemplos con código que puedes copiar y pegar para experimentar.
 ```html
 <img src="ejemplo.jpg" class="w-64 h-auto mx-auto rounded-lg shadow-md">
 ```
+Imagen centrada, con ancho fijo, altura proporcional, bordes redondeados y sombra media.
 
 `w-64`: ancho fijo de 16rem (256px).  
 `h-auto`: ajusta la altura automáticamente manteniendo la proporción.  
@@ -134,6 +148,7 @@ Incluye ejemplos con código que puedes copiar y pegar para experimentar.
   <p>Elemento 3</p>
 </div>
 ```
+Contenedor con varios elementos apilados verticalmente y separados por un espacio uniforme.
 
 `space-y-4`: agrega un espacio vertical de 1rem (16px) entre los elementos hijos.  
 
@@ -144,6 +159,7 @@ Incluye ejemplos con código que puedes copiar y pegar para experimentar.
   Caja con ancho fijo de 16rem (256px)
 </div>
 ```
+Caja azul claro con ancho fijo, padding interno y bordes redondeados.
 
 `w-64`: fija el ancho a 16rem (256px).  
 `bg-blue-200`: color de fondo azul claro.  
@@ -163,6 +179,7 @@ Incluye ejemplos con código que puedes copiar y pegar para experimentar.
   </button>
 </div>
 ```
+Contenedor flex con fondo gris, contenido alineado al centro y distribuido a los extremos, que incluye un título y un botón verde con bordes en forma de píldora.
 
 `flex`: convierte el contenedor en un flexbox.  
 `items-center`: alinea los elementos hijos verticalmente al centro.  
@@ -170,9 +187,7 @@ Incluye ejemplos con código que puedes copiar y pegar para experimentar.
 `bg-gray-200`: fondo gris claro.  
 `p-4`: padding interno de 1rem (16px) en todos los lados.  
 `rounded`: bordes redondeados.  
-
 `font-medium`: aplica un peso de fuente medio.  
-
 `bg-green-500`: fondo verde (nivel 500).  
 `hover:bg-green-700`: cambia a un verde más oscuro al pasar el ratón.  
 `text-white`: color de texto blanco.  
@@ -191,13 +206,13 @@ Incluye ejemplos con código que puedes copiar y pegar para experimentar.
   <div class="bg-blue-200 p-4 rounded">Item 4</div>
 </div>
 ```
+Cuadrícula responsiva que muestra 1, 2 o 4 columnas según el tamaño de pantalla, con ítems de colores, padding y bordes redondeados.
 
 `grid`: convierte el contenedor en un grid.  
 `grid-cols-1`: establece 1 columna por defecto en pantallas pequeñas.  
 `md:grid-cols-2`: establece 2 columnas en pantallas medianas (≥768px).  
 `lg:grid-cols-4`: establece 4 columnas en pantallas grandes (≥1024px).  
 `gap-6`: añade un espacio de 1.5rem (24px) entre las celdas del grid.  
-
 `bg-yellow-200`: fondo amarillo claro.  
 `bg-red-200`: fondo rojo claro.  
 `bg-purple-200`: fondo púrpura claro.  
@@ -214,21 +229,18 @@ Incluye ejemplos con código que puedes copiar y pegar para experimentar.
   <div class="bg-red-300 p-2">Caja 3</div>
 </div>
 ```
-
+Contenedor flex con fondo gris y separación entre cajas, donde la segunda caja se expande para ocupar el espacio restante.
 La **Caja 2** se expande y ocupa todo el espacio restante.
 
 `flex`: convierte el contenedor en un flexbox.  
 `bg-gray-200`: fondo gris claro.  
 `p-4`: padding interno de 1rem (16px).  
 `space-x-2`: añade un espacio horizontal de 0.5rem (8px) entre los hijos.  
-
 `bg-blue-300`: fondo azul claro (nivel 300).  
 `p-2`: padding interno de 0.5rem (8px).  
-
 `bg-green-300`: fondo verde claro (nivel 300).  
 `p-2`: padding interno de 0.5rem (8px).  
 `flex-grow`: permite que el elemento crezca y ocupe el espacio restante disponible.  
-
 `bg-red-300`: fondo rojo claro (nivel 300).  
 `p-2`: padding interno de 0.5rem (8px).  
 
@@ -242,6 +254,7 @@ La **Caja 2** se expande y ocupa todo el espacio restante.
   </div>
 </div>
 ```
+Contenedor con fondo gris, tamaño fijo y borde, dentro del cual hay una caja roja posicionada en la esquina superior izquierda.
 
 El elemento **rojo** se coloca en la esquina superior izquierda del contenedor.
 
@@ -269,6 +282,7 @@ El elemento **rojo** se coloca en la esquina superior izquierda del contenedor.
   Hover mágico ✨
 </button>
 ```
+Botón índigo con texto blanco y bordes redondeados, que al pasar el ratón oscurece, se agranda ligeramente y muestra una transición suave.
 
 `bg-indigo-500`: fondo índigo (nivel 500).  
 `hover:bg-indigo-700`: cambia a un índigo más oscuro al pasar el ratón.  
@@ -288,6 +302,7 @@ El elemento **rojo** se coloca en la esquina superior izquierda del contenedor.
   Caja con opacidad
 </div>
 ```
+Caja negra semitransparente con texto blanco, padding y bordes redondeados, que se vuelve totalmente opaca al pasar el ratón.
 
 `bg-black`: aplica un fondo negro.  
 `opacity-50`: establece la opacidad al 50%.  
@@ -303,6 +318,7 @@ El elemento **rojo** se coloca en la esquina superior izquierda del contenedor.
   Caja con efecto de escala y sombra
 </div>
 ```
+Caja azul con texto blanco, padding y bordes redondeados, que al pasar el ratón crece un poco, añade una sombra grande y lo hace con una transición suave.
 
 `bg-blue-400`: aplica un fondo azul (nivel 400).  
 `text-white`: color de texto blanco.  
@@ -322,6 +338,7 @@ El elemento **rojo** se coloca en la esquina superior izquierda del contenedor.
   Caja con opacidad
 </div>
 ```
+Caja verde con texto blanco, padding y bordes redondeados, que inicia con 75% de opacidad y se vuelve totalmente visible al pasar el ratón con una transición suave.
 
 `bg-green-500`: aplica un fondo verde (nivel 500).  
 `text-white`: color de texto blanco.  
@@ -342,7 +359,7 @@ El elemento **rojo** se coloca en la esquina superior izquierda del contenedor.
   Contenedor con padding responsivo
 </div>
 ```
-Este div crea un contenedor centrado con padding que aumenta según el tamaño de la pantalla.
+Contenedor centrado que ajusta su ancho automáticamente y aplica distinto nivel de padding según el tamaño de la pantalla.
 
 `container`: establece un ancho máximo adaptado al tamaño de pantalla.  
 `mx-auto`: centra el contenedor horizontalmente con márgenes automáticos.  
@@ -356,6 +373,7 @@ Este div crea un contenedor centrado con padding que aumenta según el tamaño d
 ```html
 <p class="hidden md:block text-green-600">Texto visible solo en pantallas medianas o más grandes</p>
 ```
+Párrafo verde que está oculto en pantallas pequeñas y solo aparece en pantallas medianas o más grandes.
 
 Aquí el párrafo se **oculta en pantallas pequeñas** y se **muestra solo a partir de pantallas medianas (≥768px)**, con texto en color verde.
 
@@ -377,6 +395,7 @@ Aquí el párrafo se **oculta en pantallas pequeñas** y se **muestra solo a par
          id="email" type="email" placeholder="ejemplo@correo.com">
 </form>
 ```
+Formulario con un campo de correo, fondo gris, bordes redondeados y efecto azul al enfocar el input.
 
 `block`: Convierte la etiqueta en un elemento de bloque.
 `text-gray-700`: Texto gris oscuro.
@@ -402,6 +421,7 @@ Aquí el párrafo se **oculta en pantallas pequeñas** y se **muestra solo a par
   <span>Plan Básico</span>
 </label>
 ```
+**Checkbox azul** para “Suscribirme” y un **radio verde** para seleccionar “Plan Básico”, con etiquetas al lado.
 
 `flex`: convierte el contenedor en un flexbox.  
 `items-center`: alinea los elementos hijos verticalmente al centro.  
@@ -425,6 +445,7 @@ Aquí el párrafo se **oculta en pantallas pequeñas** y se **muestra solo a par
   <a href="#" class="hover:bg-gray-700 p-2 rounded transition-colors duration-300">Contacto</a>
 </nav>
 ```
+**Barra de navegación horizontal** gris oscuro con enlaces blancos que cambian de fondo al pasar el mouse.
 
 `flex`: convierte el contenedor en un flexbox.  
 `space-x-4`: añade un espacio horizontal de 1rem (16px) entre los elementos hijos.  
@@ -446,6 +467,7 @@ Aquí el párrafo se **oculta en pantallas pequeñas** y se **muestra solo a par
   Nuevo
 </span>
 ```
+**Badge pequeño azul** con texto “Nuevo” y bordes redondeados.
 
 `bg-blue-100`: fondo azul muy claro.  
 `text-blue-800`: color de texto azul oscuro.  
@@ -464,6 +486,7 @@ Aquí el párrafo se **oculta en pantallas pequeñas** y se **muestra solo a par
   <span class="block sm:inline">Algo salió mal.</span>
 </div>
 ```
+Alerta de error roja con el texto “Error: Algo salió mal.” y bordes redondeados.
 
 `bg-red-100`: fondo rojo muy claro.  
 `border`: aplica un borde de 1px sólido.  
@@ -473,7 +496,6 @@ Aquí el párrafo se **oculta en pantallas pequeñas** y se **muestra solo a par
 `py-3`: padding vertical de 0.75rem (12px).  
 `rounded`: bordes redondeados.  
 `relative`: establece un contexto de posicionamiento relativo.  
-
 `font-bold`: aplica un peso de fuente en negrita.  
 `block`: muestra el elemento como bloque (ocupa todo el ancho).  
 `sm:inline`: a partir de pantallas pequeñas (≥640px), muestra el elemento como inline.  
@@ -500,6 +522,8 @@ Aquí el párrafo se **oculta en pantallas pequeñas** y se **muestra solo a par
   </div>
 </div>
 ```
+
+**Tarjeta de producto** responsiva con **imagen**, **título**, **descripción** y **botón** de acción.
 
 `max-w-md`: ancho máximo de 28rem (448px).  
 `mx-auto`: centra el contenedor horizontalmente.  
